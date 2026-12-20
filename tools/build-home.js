@@ -178,8 +178,8 @@ const html = `<!DOCTYPE html>
 <meta property="og:description" content="132 篇知識庫 · 18 種寶石鑑定 · 每日更新，白話不繞口的玉石珠寶百科。">
 <meta property="og:url" content="https://fufuloo.com/">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:image" content="https://fufuloo.com/assets/og/home.png">
-<meta property="og:image:secure_url" content="https://fufuloo.com/assets/og/home.png">
+<meta property="og:image" content="https://fufuloo.com/assets/og/home.png?v=20261220">
+<meta property="og:image:secure_url" content="https://fufuloo.com/assets/og/home.png?v=20261220">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -187,7 +187,7 @@ const html = `<!DOCTYPE html>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="看懂富貴玉石，先學會怎麼看｜fufuloo 富富鹿">
 <meta name="twitter:description" content="132 篇知識庫 · 18 種寶石鑑定 · 每日更新，白話不繞口的玉石珠寶百科。">
-<meta name="twitter:image" content="https://fufuloo.com/assets/og/home.png">
+<meta name="twitter:image" content="https://fufuloo.com/assets/og/home.png?v=20261220">
 <meta name="theme-color" content="#0e3b2e">
 <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 <link rel="apple-touch-icon" href="assets/images/favicon-180.png">

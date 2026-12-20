@@ -72,7 +72,7 @@ function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').rep
 
 function block(p){
   const url = 'https://fufuloo.com/' + (p.dir ? p.dir + '/' : '');
-  const img = 'https://fufuloo.com/assets/og/' + p.key + '.png';
+  const img = 'https://fufuloo.com/assets/og/' + p.key + '.png?v=20261220';
   return [
     `<title>${esc(p.title)}</title>`,
     `<meta name="description" content="${esc(p.desc)}">`,
@@ -94,8 +94,8 @@ function block(p){
     `<meta name="twitter:description" content="${esc(p.ogDesc)}">`,
     `<meta name="twitter:image" content="${img}">`,
     `<meta name="theme-color" content="${p.accent}">`,
-    `<link rel="icon" type="image/svg+xml" href="${p.icon}">`,
-    `<link rel="apple-touch-icon" href="${p.apple}">`
+    `<link rel="icon" type="image/svg+xml" href="${p.icon}?v=20261220">`,
+    `<link rel="apple-touch-icon" href="${p.apple}?v=20261220">`
   ].join('\n');
 }
 
