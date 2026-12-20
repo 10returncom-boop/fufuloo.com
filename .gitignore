@@ -1,0 +1,17 @@
+# 備份與舊版（不進版控、不上傳）
+_backup/
+_存檔/
+sitemap.xml.bak-*
+*.zip
+
+# 未被引用的 PNG 原圖（站內只用 webp / jpg）
+images-png/
+
+# 本機工具與暫存
+.wrangler/
+node_modules/
+.DS_Store
+Thumbs.db
+artassessment/_build/
+*.bak
+shop/

@@ -1,0 +1,72 @@
+{
+  "_說明": "每日 3 篇的輸入檔。複製本檔為 YYYY-MM-DD.json，改內容後執行 pwsh tools\\build.ps1 -Inbox tools\\inbox\\YYYY-MM-DD.json。slug 一旦上線不要改；dir 只能是 blog 或 news。sections 用 HTML 片段（p/ul/table/callout），img 必須是站內 images/ 既有且主題相符的圖，並在 imgAlt 寫出畫面實際內容。",
+  "date": "2026-12-21",
+  "posts": [
+    {
+      "dir": "blog",
+      "slug": "blog-YYYYMMDD-topic-one",
+      "title": "（範例）標題：用一句話說清楚這篇要解決什麼問題",
+      "desc": "（範例）80–110 字的摘要，會進 meta description、RSS、卡片與搜尋索引。",
+      "tags": ["市場觀察", "黃金"],
+      "keywords": "黃金, 工費, 換金",
+      "read": 6,
+      "img": "../images/gold_purity_karat_01.webp",
+      "imgAlt": "頸部配戴金色花形吊墜項鍊的特寫（描述畫面實際內容，不可寫看不見的東西）",
+      "imgW": 720,
+      "imgH": 765,
+      "lead": "（範例）導言：先用 2–3 句把讀者的處境說出來，再給出這篇的結論方向。",
+      "sections": [
+        {
+          "h2": "一、先把名詞定義清楚",
+          "html": "<p>（段落）</p>\n<ul><li>（要點，可執行、可驗證）</li><li>（要點）</li></ul>"
+        },
+        {
+          "h2": "二、實際怎麼算／怎麼做",
+          "html": "<table><thead><tr><th>項目</th><th>算法</th><th>備註</th></tr></thead><tbody><tr><td>（欄位）</td><td>（公式或數字，需可查證）</td><td>（提醒）</td></tr></tbody></table>"
+        },
+        {
+          "h2": "三、常見誤區",
+          "html": "<div class=\"callout callout--myth\"><div class=\"callout-title\">⚠️ 誤區：……</div><p>（為什麼錯、正確做法）</p></div>"
+        }
+      ],
+      "refs": [
+        { "t": "GIA — Gem Encyclopedia", "u": "https://www.gia.edu/gem-encyclopedia" }
+      ]
+    },
+    {
+      "dir": "news",
+      "slug": "news-YYYYMMDD-topic-two",
+      "title": "（範例）市場觀察標題：只寫機制與數字區間，不作價格預測",
+      "desc": "（範例）摘要。",
+      "tags": ["市場觀察"],
+      "read": 5,
+      "img": "../images/silver_tarnish_care_01.webp",
+      "imgAlt": "銀飾清潔前後對照（描述畫面實際內容）",
+      "imgW": 720,
+      "imgH": 720,
+      "lead": "（範例）導言。",
+      "sections": [
+        { "h2": "發生了什麼", "html": "<p>（可查證的事實與來源日期）</p>" },
+        { "h2": "對消費者的意義", "html": "<ul><li>（可執行建議）</li></ul>" }
+      ],
+      "refs": [{ "t": "來源名稱", "u": "https://example.com" }]
+    },
+    {
+      "dir": "blog",
+      "slug": "blog-YYYYMMDD-topic-three",
+      "title": "（範例）保養或選購類標題",
+      "desc": "（範例）摘要。",
+      "tags": ["保養"],
+      "read": 5,
+      "img": "../images/organic_gem_care_collection_01.webp",
+      "imgAlt": "珍珠與粉珊瑚珠串置於貝殼上（描述畫面實際內容）",
+      "imgW": 600,
+      "imgH": 400,
+      "lead": "（範例）導言。",
+      "sections": [
+        { "h2": "日常五個動作", "html": "<ul><li>（動作）</li></ul>" }
+      ],
+      "refs": []
+    }
+  ]
+}

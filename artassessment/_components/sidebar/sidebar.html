@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sidebar 共用元件模板</title>
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+
+<!-- ==========================================================================
+     Sidebar 共用元件（可重用）
+     結構：左側 sticky 導覽 + 右側主內容
+     插槽：
+       1. 分類導覽（必備）  .aat-side-nav
+       2. 本頁目錄（選用）  .aat-toc
+       3. 提示卡片（選用）  .aat-side-card
+     令牌：{{...}} 於組裝時替換；未使用的選用區塊可整段刪除。
+     ========================================================================== -->
+
+<div class="aat-layout">
+
+  <aside class="aat-sidebar" aria-label="側邊導覽">
+
+    <!-- 1. 分類導覽（必備） -->
+    <nav class="aat-side-block">
+      <p class="aat-side-title">{{SIDE_TITLE}}</p>
+      <ul class="aat-side-nav">
+        <!-- 重複項目：目前頁面加上 class="is-active" -->
+        <li><a href="{{NAV_HREF_1}}" class="is-active">{{NAV_LABEL_1}}</a></li>
+        <li><a href="{{NAV_HREF_2}}">{{NAV_LABEL_2}}</a></li>
+        <li><a href="{{NAV_HREF_3}}">{{NAV_LABEL_3}}</a></li>
+      </ul>
+    </nav>
+
+    <!-- 2. 本頁目錄（選用；無標題段落時整段刪除） -->
+    <nav class="aat-side-block">
+      <p class="aat-side-title">本頁目錄</p>
+      <ul class="aat-toc">
+        <li><a href="#{{TOC_ANCHOR_1}}">{{TOC_TITLE_1}}</a></li>
+        <li><a href="#{{TOC_ANCHOR_2}}">{{TOC_TITLE_2}}</a></li>
+      </ul>
+    </nav>
+
+    <!-- 3. 提示卡片（選用；不需要時整段刪除） -->
+    <aside class="aat-side-card">
+      <b>{{CARD_TITLE}}</b>
+      {{CARD_BODY}}
+    </aside>
+
+  </aside>
+
+  <!-- 主內容區 -->
+  <main class="aat-main" id="main">
+    <!-- 在此置入頁面正文、表格、卡片等內容 -->
+  </main>
+
+</div>
+
+</body>
+</html>

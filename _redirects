@@ -1,4 +1,9 @@
-/shop/api/*   /shop/api/:splat   200
-/shop/*       /shop/index.html    200
-# www → 主網域 301（正式網域啟用後生效）
+# ===== 轉址規則（Cloudflare Pages）=====
+# 商店已關閉：頁面一律導回首頁（/shop/api/* 由 Functions 接手，不在此列）
+
+/shop            /    301
+/shop/           /    301
+/shop/index.html /    301
+
+# www → 主網域（正式網域上線後生效）
 https://www.fufuloo.com/*  https://fufuloo.com/:splat  301

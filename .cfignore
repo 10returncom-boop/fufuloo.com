@@ -1,0 +1,25 @@
+# Cloudflare Pages 上傳排除清單（wrangler pages deploy 與 Git 整合都會參考）
+_backup
+_存檔
+images-png
+.wrangler
+node_modules
+tools
+*.zip
+sitemap.xml.bak-*
+.DS_Store
+Thumbs.db
+shop/functions
+shop/_pay-inline.js.bak
+.git
+.dev.vars
+*.map
+artassessment/_build
+.cfignore
+.gitignore
+.assetsignore
+*.bak
+*.ps1
+shop
+assets/og/shop.png
+assets/icons/shop

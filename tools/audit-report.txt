@@ -1,0 +1,45 @@
+# fufuloo 全站稽核 2026-12-20
+HTML 頁面：155
+
+## 死鏈：0
+
+## 缺圖：0
+
+## 圖片尺寸比例不符：31
+  - blog/index.html → ../images/gold_purity_karat_01.webp（800x500 vs 實際 720x765）
+  - blog/index.html → ../images/silver_tarnish_oxidation_01.webp（800x500 vs 實際 720x720）
+  - blog/index.html → ../images/hero/jewelry-32.webp（800x500 vs 實際 2848x1600）
+  - blog/index.html → ../images/lab_grown_vs_natural_diamond_01.webp（800x500 vs 實際 800x457）
+  - blog/index.html → ../images/news/unsplash-gem-rough-specimens.jpg（800x500 vs 實際 1200x1772）
+  - blog/index.html → ../images/news/unsplash-silver-necklace.jpg（800x500 vs 實際 1200x1800）
+  - blog/index.html → ../images/karat_comparison_18k_14k_10k_01.webp（800x500 vs 實際 720x720）
+  - blog/index.html → ../images/jade_type_abc_01.webp（800x500 vs 實際 720x720）
+  - blog/index.html → ../images/gem_certificate_reading_01.webp（800x500 vs 實際 500x500）
+  - encyclopedia/index.html → ../images/gold_purity_karat_01.webp（2848x1600 vs 實際 720x765）
+  - encyclopedia/index.html → ../images/gem_testing_toolkit_01.webp（2848x1600 vs 實際 720x720）
+  - index.html → images/hero/jewelry-32.webp（800x500 vs 實際 2848x1600）
+  - index.html → images/hero/jewelry-24.webp（800x500 vs 實際 2848x1600）
+  - index.html → images/hero/jewelry-08.webp（800x500 vs 實際 2848x1600）
+  - index.html → images/hero/jewelry-10.webp（800x500 vs 實際 2848x1600）
+  - index.html → images/hero/jewelry-01.webp（800x500 vs 實際 2848x1600）
+  - index.html → images/hero/jewelry-04.webp（800x500 vs 實際 2848x1600）
+  - index.html → images/gold_purity_karat_01.webp（800x500 vs 實際 720x765）
+  - index.html → images/gem_testing_toolkit_01.webp（800x500 vs 實際 720x720）
+  - index.html → images/gold_purity_karat_01.webp（800x500 vs 實際 720x765）
+  - index.html → images/silver_tarnish_oxidation_01.webp（800x500 vs 實際 720x720）
+  - index.html → images/hero/jewelry-32.webp（800x500 vs 實際 2848x1600）
+  - index.html → images/news/unsplash-starlight-fire.jpg（800x500 vs 實際 1200x800）
+  - index.html → images/organic_gem_care_collection_01.webp（800x500 vs 實際 600x400）
+  - index.html → images/hero/jewelry-01.webp（800x500 vs 實際 2848x1600）
+  - news/index.html → ../images/lab_grown_vs_natural_diamond_01.webp（800x500 vs 實際 800x457）
+  - news/index.html → ../images/news/unsplash-gem-rough-specimens.jpg（800x500 vs 實際 1200x1772）
+  - news/index.html → ../images/news/unsplash-silver-necklace.jpg（800x500 vs 實際 1200x1800）
+  - news/index.html → ../images/karat_comparison_18k_14k_10k_01.webp（800x500 vs 實際 720x720）
+  - news/index.html → ../images/jade_type_abc_01.webp（800x500 vs 實際 720x720）
+  - news/index.html → ../images/gem_certificate_reading_01.webp（800x500 vs 實際 500x500）
+
+## meta 缺漏：0
+
+## H1 數量異常：0
+
+## 簡體字：0

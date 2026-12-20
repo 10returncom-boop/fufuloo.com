@@ -1,0 +1,118 @@
+
+## 死鏈／缺檔：0
+
+## 大小寫不一致（CF 會 404）：0
+
+## 中文或空白檔名（需 URL 編碼）：0
+
+## 錨點不存在：0
+
+## 圖片寬高與實際比例不符：0
+
+## 圖片缺 alt：0
+
+## H1 異常：1
+ - shop/index.html：H1 x12
+
+## title 問題：0
+
+## description 缺漏：1
+ - artassessment/_components/sidebar/sidebar.html：缺 description
+
+## 重複 title：0
+
+## 重複 description：0
+
+## 簡體字：0
+
+## 敏感字眼（保證/保值…）：55
+ - admin/index.html：100%
+ - artassessment/authentication-faq-30.html：保證
+ - artassessment/authentication-sop-report.html：保證
+ - artassessment/chinese-ceramics-authentication.html：絕對
+ - artassessment/chinese-jade-carvings.html：保證
+ - artassessment/chinese-paintings-authentication.html：絕對
+ - artassessment/coins-medals-guide.html：保證
+ - artassessment/condition-report-guide.html：絕對
+ - artassessment/photographs-authentication-guide.html：絕對
+ - artassessment/scientific-examination-methods.html：絕對
+ - blog/blog-bigger-better-myth.html：保證
+ - blog/blog-certificate-equals-safe.html：保證
+ - blog/blog-choosing-first-gemstone.html：保證
+ - encyclopedia/diamond/diamond-cut-brilliance-fire.html：保證
+ - encyclopedia/diamond/eight-hearts-eight-arrows.html：保證
+ - encyclopedia/diamond/fancy-diamond-cuts.html：絕對
+ - encyclopedia/diamond/gia-report-reading-guide.html：保證
+ - encyclopedia/diamond/lab-grown-vs-natural-diamond.html：保證
+ - encyclopedia/diamond/milky-brown-green-diamonds.html：保證
+ - encyclopedia/diamond/moissanite-vs-diamond.html：絕對
+ - encyclopedia/diamond/secondhand-diamond-value.html：保證
+ - encyclopedia/diamond/secondhand-diamond-value.html：100%
+ - encyclopedia/emerald/colombian-emerald-muzo-chivor.html：保證
+ - encyclopedia/emerald/emerald-buying-care-guide.html：保證
+ - encyclopedia/emerald/emerald-buying-care-guide.html：絕對
+ - encyclopedia/gems/colored-gem-buying-guide.html：保證
+ - encyclopedia/gems/rough-gemstone-collecting-guide.html：保證
+ - encyclopedia/gems/tanzanite-iolite-tsavorite.html：保證
+ - encyclopedia/jade/jade-culture-heritage.html：保證
+ - encyclopedia/jade/jade-gambling-rough-stones.html：保證
+ - encyclopedia/jade/jadeite-nephrite-overview.html：保證
+ - encyclopedia/jade/jadeite-water-color-value.html：保證
+ - encyclopedia/jade/myanmar-jadeite-mines.html：保證
+ - encyclopedia/metal/gold-overview.html：保證
+ - encyclopedia/metal/gold-testing-methods.html：絕對
+ - encyclopedia/metal/platinum-testing-methods.html：100%
+ - encyclopedia/metal/precious-metal-investment.html：保證
+ - encyclopedia/metal/silver-guide.html：保證
+ - encyclopedia/metal/silver-guide.html：100%
+ - encyclopedia/organic/natural-vs-cultured-pearls.html：保證
+ - encyclopedia/organic/organic-gem-care-guide.html：保證
+ - encyclopedia/ruby-sapphire/asterism-star-ruby-sapphire.html：絕對
+ - encyclopedia/ruby-sapphire/corundum-hardness-inclusions.html：絕對
+ - encyclopedia/ruby-sapphire/heat-treated-vs-unheated-corundum.html：保證
+ - encyclopedia/ruby-sapphire/heat-treated-vs-unheated-corundum.html：絕對
+ - encyclopedia/ruby-sapphire/royal-blue-cornflower-blue-sapphire.html：絕對
+ - encyclopedia/ruby-sapphire/ruby-origins-myanmar-mozambique.html：保證
+ - encyclopedia/ruby-sapphire/ruby-origins-myanmar-mozambique.html：絕對
+ - encyclopedia/ruby-sapphire/ruby-sapphire-buying-guide.html：保證
+ - encyclopedia/ruby-sapphire/sapphire-origins-kashmir-sri-lanka.html：絕對
+ - lab/index.html：100%
+ - news/news-gold-jewelry-wear-care.html：保證
+ - news/news-gold-jewelry-wear-care.html：100%
+ - news/news-lab-grown-vs-natural-2026.html：絕對
+ - shop/index.html：100%
+
+## JSON-LD 解析失敗：0
+
+## 頁內 JS 語法錯誤：0
+
+## sitemap 問題：0
+
+## rss 問題：0
+
+## http:// 混合內容：10
+ - artassessment/clocks-mechanical-guide.html → http://www.connectingtocollections.org/wp-content/uploads/2019/11/C2CC-Clock-Collections-Care-Presentation-01202020.pdf
+ - artassessment/clocks-mechanical-guide.html → http://resources.culturalheritage.org/anagpic-student-papers/wp-content/uploads/sites/11/2020/04/anagpic2011_Bailey_Paper.pdf
+ - artassessment/coins-medals-guide.html → http://www.shturl.cc/ccade262bcd3fddda9d502af0b89defc
+ - artassessment/collection-care-environment.html → http://www.connectingtocollections.org/wp-content/uploads/2019/11/C2CC-Clock-Collections-Care-Presentation-01202020.pdf
+ - artassessment/metal-organic-conservation.html → http://www.connectingtocollections.org/wp-content/uploads/2019/11/C2CC-Clock-Collections-Care-Presentation-01202020.pdf
+ - artassessment/prints-multiples-guide.html → http://www.printalliance.org/resources/re_printspolitics.html
+ - artassessment/sources.html → http://www.connectingtocollections.org/wp-content/uploads/2019/11/C2CC-Clock-Collections-Care-Presentation-01202020.pdf
+ - artassessment/sources.html → http://resources.culturalheritage.org/anagpic-student-papers/wp-content/uploads/sites/11/2020/04/anagpic2011_Bailey_Paper.pdf
+ - artassessment/sources.html → http://www.shturl.cc/ccade262bcd3fddda9d502af0b89defc
+ - artassessment/sources.html → http://www.printalliance.org/resources/re_printspolitics.html
+
+## 本機路徑洩漏：0
+
+## 其他結構問題：2
+ - admin/index.html：重複 id dStatus
+ - shop/index.html：重複 id f_storeName,f_storeId,stepBack2,stepNext2
+
+## 部署風險
+ - 檔案總數（不含備份）：555
+ - 總容量：63.3 MB
+ - 單檔 >25MiB：0 
+ - 系統垃圾檔：0 
+ - site-2026.css 版本：?v=20261220n
+ - main.js 版本：?v=20261220j
+ - 檢查頁面數：204

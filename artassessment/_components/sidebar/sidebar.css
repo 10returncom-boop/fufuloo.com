@@ -1,0 +1,131 @@
+/* ==========================================================================
+   Sidebar 共用元件樣式（可重用／獨立引入）
+   命名空間：aat- 前綴，避免與宿主站樣式衝突。
+   配色以 CSS 變數為準；若宿主未定義，括號內為預設 fallback。
+   ========================================================================== */
+
+.aat-layout{
+  --aat-ink:        var(--ink, #1b1a18);
+  --aat-ink-2:      var(--ink-2, #4a463f);
+  --aat-ink-3:      var(--ink-3, #7a746a);
+  --aat-line:       var(--line, #e2dbcd);
+  --aat-line-2:     var(--line-2, #cfc5b2);
+  --aat-accent:     var(--accent, #8c1f1a);
+  --aat-accent-2:   var(--accent-2, #b4472f);
+  --aat-grad-b:     var(--grad-b, linear-gradient(180deg, #fffdf8 0%, #f2ebdd 100%));
+  --aat-radius:     var(--radius, 10px);
+  --aat-sidebar-w:  250px;
+  --aat-sans:       var(--sans, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif);
+  --aat-serif:      var(--serif, "Noto Serif TC", "Songti TC", Georgia, serif);
+
+  display: grid;
+  grid-template-columns: var(--aat-sidebar-w) minmax(0, 1fr);
+  gap: 42px;
+  padding: 34px 0 60px;
+  font-family: var(--aat-sans);
+  color: var(--aat-ink);
+}
+
+/* ---------- 側邊欄 ---------- */
+.aat-sidebar{
+  position: sticky;
+  top: 132px;
+  align-self: start;
+  max-height: calc(100vh - 160px);
+  overflow: auto;
+  padding-right: 6px;
+}
+
+.aat-side-block{ margin-bottom: 26px; }
+
+.aat-side-title{
+  font-size: .7rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--aat-ink-3);
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+
+/* 分類導覽 */
+.aat-side-nav{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: .87rem;
+}
+.aat-side-nav li{ margin: 0; }
+.aat-side-nav a{
+  display: block;
+  padding: 6px 10px;
+  border-left: 2px solid var(--aat-line);
+  color: var(--aat-ink-2);
+}
+.aat-side-nav a:hover{
+  border-left-color: var(--aat-accent-2);
+  background: var(--aat-grad-b);
+  text-decoration: none;
+}
+.aat-side-nav a.is-active{
+  border-left-color: var(--aat-accent);
+  color: var(--aat-accent);
+  font-weight: 600;
+  background: var(--aat-grad-b);
+}
+
+/* 本頁目錄 */
+.aat-toc{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: .82rem;
+  border-left: 1px solid var(--aat-line);
+}
+.aat-toc li a{
+  display: block;
+  padding: 4px 10px;
+  color: var(--aat-ink-3);
+}
+.aat-toc li a:hover{
+  color: var(--aat-accent);
+  text-decoration: none;
+}
+
+/* 提示卡片 */
+.aat-side-card{
+  border: 1px solid var(--aat-line);
+  border-radius: var(--aat-radius);
+  padding: 14px;
+  background: var(--aat-grad-b);
+  font-size: .82rem;
+  color: var(--aat-ink-2);
+}
+.aat-side-card b{
+  display: block;
+  font-family: var(--aat-serif);
+  margin-bottom: 6px;
+  color: var(--aat-ink);
+}
+
+/* ---------- 主內容 ---------- */
+.aat-main{ min-width: 0; }
+
+/* ---------- 響應式：窄屏單欄，隱藏側邊欄 ---------- */
+@media (max-width: 900px){
+  .aat-layout{
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-top: 22px;
+  }
+  .aat-sidebar{
+    position: static;
+    max-height: none;
+    display: none;
+  }
+}
+
+/* ---------- 列印：隱藏側邊欄 ---------- */
+@media print{
+  .aat-sidebar{ display: none; }
+  .aat-layout{ display: block; }
+}
